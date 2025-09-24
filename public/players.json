@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "battingStyle": "Left-Hand-Bat",
+    "price": "$120000",
+    "rating": 9.5,
+    "image": "https://i.ibb.co.com/Nd0VWqhH/1696748634550-Shakib-Al-Hasan.webp"
+  },
+  {
+    "name": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "battingStyle": "Left-Hand-Bat",
+    "price": "$95000",
+    "rating": 8.7,
+    "image": "https://i.ibb.co.com/v6bCWr92/download.jpg"
+  },
+  {
+    "name": "Mushfiqur Rahim",
+    "country": "Bangladesh",
+    "role": "Wicket-Keeper",
+    "battingStyle": "Right-Hand-Bat",
+    "price": "$110000",
+    "rating": 8.9,
+    "image": "https://i.ibb.co.com/rGgZt4TC/download-2.jpg"
+  },
+  {
+    "name": "Mustafizur Rahman",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "battingStyle": "Left-Hand-Bat",
+    "price": "$100000",
+    "rating": 9.0,
+    "image": "https://i.ibb.co/WkzXfX7/mustafiz.jpg"
+  },
+  {
+    "name": "Mahmudullah Riyad",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "battingStyle": "Right-Hand-Bat",
+    "price": "$90000",
+    "rating": 8.5,
+    "image": "https://i.ibb.co/7WmjRwj/mahmudullah.jpg"
+  },
+  {
+    "name": "Litton Das",
+    "country": "Bangladesh",
+    "role": "Wicket-Keeper",
+    "battingStyle": "Right-Hand-Bat",
+    "price": "$95000",
+    "rating": 8.6,
+    "image": "https://i.ibb.co/mSYyXWt/litton.jpg"
+  },
+  {
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "Batsman",
+    "battingStyle": "Right-Hand-Bat",
+    "price": "$200000",
+    "rating": 9.8,
+    "image": "https://i.ibb.co/hRHrYfB/kohli.jpg"
+  },
+  {
+    "name": "Rohit Sharma",
+    "country": "India",
+    "role": "Batsman",
+    "battingStyle": "Right-Hand-Bat",
+    "price": "$180000",
+    "rating": 9.3,
+    "image": "https://i.ibb.co/rtm1R4S/rohit.jpg"
+  },
+  {
+    "name": "Ravindra Jadeja",
+    "country": "India",
+    "role": "All-Rounder",
+    "battingStyle": "Left-Hand-Bat",
+    "price": "$160000",
+    "rating": 9.1,
+    "image": "https://i.ibb.co/wYJrX90/jadeja.jpg"
+  },
+  {
+    "name": "Andre Russell",
+    "country": "West Indies",
+    "role": "All-Rounder",
+    "battingStyle": "Right-Hand-Bat",
+    "price": "$150000",
+    "rating": 9.4,
+    "image": "https://i.ibb.co/4P3H5F2/russell.jpg"
+  },
+  {
+    "name": "Chris Gayle",
+    "country": "West Indies",
+    "role": "Batsman",
+    "battingStyle": "Left-Hand-Bat",
+    "price": "$160000",
+    "rating": 9.2,
+    "image": "https://i.ibb.co.com/pvYZ0dqh/download-1.jpg"
+  },
+  {
+    "name": "David Miller",
+    "country": "South Africa",
+    "role": "Batsman",
+    "battingStyle": "Left-Hand-Bat",
+    "price": "$135000",
+    "rating": 8.8,
+    "image": "https://i.ibb.co/Ns7DpnS/miller.jpg"
+  }
+]
